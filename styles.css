@@ -93,3 +93,72 @@ mask-image:linear-gradient(180deg,#000,transparent)}
 .deposit-promo small{display:block;color:#85988a;font-size:9px;line-height:1.7;margin-top:14px}
 .deposit-promo .button{flex-shrink:0}
 @media(max-width:680px){.vehicle-listings{grid-template-columns:1fr;gap:26px}.listing-card .vehicle-image{height:230px}.deposit-promo{padding:60px 6%;display:block}.deposit-promo .button{margin-top:24px}}
+
+/* Responsive layout refinements */
+.nav-cta{color:#e2c27d}
+.intro-strip{border-color:rgba(198,161,91,.22)}
+.art-glow{background:radial-gradient(ellipse,rgba(198,161,91,.2),rgba(198,161,91,.04) 45%,transparent 72%)}
+.why-visual{background:radial-gradient(circle at 50% 48%,#30291d,#0a100c 65%)}
+.why-visual:before{border-color:rgba(198,161,91,.16)}
+.why-monogram span{color:#c6a15b}
+.deposit-promo{background:linear-gradient(110deg,#211b10,#090d0a 72%);border-color:rgba(198,161,91,.24)}
+@media(max-width:1024px){
+ .site-header{padding-left:5%;padding-right:5%}
+ .main-nav{gap:18px}
+ .hero{padding-left:5%;padding-right:5%}
+ .hero-copy{width:52%}
+ .hero-car{width:135%;margin-left:-12%}
+ .section-pad{padding-left:5%;padding-right:5%}
+ .vehicle-listings{gap:20px}
+ .listing-card .vehicle-image{height:235px}
+ .why-section{gap:5%}
+}
+@media(max-width:760px){
+ .announcement{padding:0 5%;font-size:7px}
+ .site-header{height:70px;padding:0 5%}
+ .brand{gap:9px}
+ .brand-mark{width:36px;height:36px;font-size:20px}
+ .brand-copy strong{font-size:10px;letter-spacing:1.5px}
+ .brand-copy small{font-size:7px;letter-spacing:1px}
+ .main-nav{top:70px}
+ .hero{min-height:730px}
+ .hero-copy{padding-top:70px}
+ .hero-art{inset:320px -10% 38px 7%;width:103%}
+ .hero-car{width:130%;margin-left:-10%}
+ .intro-strip{grid-template-columns:1fr;gap:12px;padding:24px 6%}
+ .strip-index{grid-column:auto}
+ .intro-strip p{font-size:19px}
+ .intro-strip>a{justify-self:start}
+ .section-heading{display:block}
+ .section-aside{margin-top:16px}
+ .vehicle-listings{grid-template-columns:1fr}
+ .listing-card .vehicle-image{height:clamp(190px,58vw,310px)}
+ .listing-card .vehicle-info{min-height:0}
+ .why-section{grid-template-columns:1fr}
+ .why-visual{height:270px}
+ .contact-section{display:block}
+ .contact-stamp{right:2%;bottom:25px}
+ .deposit-promo{display:block}
+ .deposit-promo .button{margin-top:22px}
+ .site-footer{display:grid;grid-template-columns:1fr auto;align-items:center}
+ .site-footer>span{grid-column:1/-1;order:3;width:auto}
+}
+@media(max-width:420px){
+ .announcement{letter-spacing:.6px}
+ .announcement-place{font-size:6px}
+ .hero{min-height:700px}
+ .hero-copy{padding-top:58px}
+ .hero h1{font-size:clamp(40px,11.5vw,52px);letter-spacing:-2.5px}
+ .hero-actions{align-items:flex-start;flex-direction:column;gap:16px}
+ .button{max-width:100%;padding:14px 16px}
+ .hero-art{inset:355px -17% 40px 0;width:115%}
+ .hero-car{width:140%;margin-left:-15%}
+ .hero-bottom{left:6%;right:6%;font-size:6px;letter-spacing:1px}
+ .section-heading h2,.why-copy h2{font-size:39px;letter-spacing:-2px}
+ .contact-inner h2{font-size:48px}
+ .contact-links{display:grid;grid-template-columns:1fr 1fr}
+ .contact-stamp{width:125px;height:125px;font-size:28px;right:-22px;opacity:.22}
+ .contact-stamp span{font-size:11px;letter-spacing:4px}
+ .site-footer{grid-template-columns:1fr}
+ .back-top{justify-self:start}
+}
