@@ -73,3 +73,23 @@ mask-image:linear-gradient(180deg,#000,transparent)}
  .hero-bottom{z-index:3}
  .hero-description{max-width:330px}
 }
+
+.vehicle-listings{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.listing-card .vehicle-image{height:270px;background:#111}
+.listing-card .vehicle-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.listing-card:hover .vehicle-image img{transform:scale(1.035)}
+.listing-card .vehicle-image:after{pointer-events:none}
+.listing-card .vehicle-tag{background:rgba(0,0,0,.72);color:#b8ffbf;padding:8px 10px}
+.listing-card .vehicle-info{align-items:flex-start;min-height:112px}
+.listing-card .vehicle-info h3{color:#f4f7f4}
+.listing-card .car-price{display:block;color:#48ee64;font:800 19px 'Manrope',sans-serif;margin-top:12px}
+.listing-card .deposit-line{display:block;color:#b8c8ba;font-size:10px;margin-top:4px}
+.collection-note a{color:#58ee70;text-decoration:underline;text-underline-offset:3px}
+.deposit-promo{padding:70px 7.2%;display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(110deg,#102416,#071009 70%);border-top:1px solid rgba(57,230,90,.25);border-bottom:1px solid rgba(57,230,90,.25)}
+.deposit-promo .eyebrow{color:#56ef6d}.deposit-promo .eyebrow span{background:#56ef6d}
+.deposit-promo h2{font-size:clamp(42px,5.2vw,68px);letter-spacing:-3px;margin:18px 0;color:#f3f8f3}
+.deposit-promo h2 em{color:#39e65a}
+.deposit-promo p:not(.eyebrow){color:#c0cfc2;font-size:12px;line-height:1.8;max-width:530px}
+.deposit-promo small{display:block;color:#85988a;font-size:9px;line-height:1.7;margin-top:14px}
+.deposit-promo .button{flex-shrink:0}
+@media(max-width:680px){.vehicle-listings{grid-template-columns:1fr;gap:26px}.listing-card .vehicle-image{height:230px}.deposit-promo{padding:60px 6%;display:block}.deposit-promo .button{margin-top:24px}}
