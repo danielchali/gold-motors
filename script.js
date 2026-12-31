@@ -23,7 +23,7 @@ if (year) year.textContent = new Date().getFullYear();
 // Add the verified business WhatsApp number here in international format,
 // without +, spaces or punctuation (example format: 26097XXXXXXX).
 // The floating WhatsApp action stays hidden until the number is confirmed.
-const whatsappNumber = '';
+const whatsappNumber = '260976580203';
 const whatsappButton = document.querySelector('#whatsapp-float');
 if (whatsappButton && /^\d{10,15}$/.test(whatsappNumber)) {
   const message = encodeURIComponent('Hello Gold Motors, I would like to enquire about your vehicles.');
